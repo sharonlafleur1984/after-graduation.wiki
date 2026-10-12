@@ -6,7 +6,7 @@
 |---|---|---|
 | **Is it easy and fun to use?** Usability sessions | **Do families stay engaged?** A small beta with accounts | **Grow:** a second state and more schools |
 | **What are we missing?** A solid design system and robust code | **Is their data safe?** Set up secure login/passwords | **Partner:** A pilot high school, nonprofits or funders |
-| **Building the product:** Build out individual accounts | **Does it fit every student?** [Onboarding](https://github.com/sharonlafleur1984/after-graduation/issues/22) Students are using it to plan their future |
+| **Building the product:** Build out individual accounts | **Does it fit every student?** [Onboarding](https://github.com/sharonlafleur1984/after-graduation/issues/22) with multiple demographics |
 
 ## Milestones
 
