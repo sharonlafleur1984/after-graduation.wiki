@@ -3,13 +3,13 @@
 
 [Dashboard](Home)
 
-_Where are we going?_
+__Where are we going?__
 * [Roadmap](Roadmap)
 
-_How do we get there?_
+__How do we get there?__
 * [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3)
 
-_Future Ideas_
+__Future Ideas__
 * [Backlog](Backlog) 
 
 **Research**
