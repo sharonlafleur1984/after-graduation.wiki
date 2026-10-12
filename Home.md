@@ -4,11 +4,14 @@
 
 An app to help high school students map out life after graduation, with an optional section for students with IEP or 504 accommodations. What started as a Claude artifact built for my son's school research project is now becoming a real product.
 
-**Hypothesis:** High school students and their parents want a way to visualize their path up to and after graduation, whether that's college or trade school. 
+**Hypothesis:** 
+High school students and their parents want a way to visualize their path up to and after graduation, whether that's college or trade school. 
 
-**Problem to solve:** We don't know yet if students or their parents would value this enough to use it and/or pay for it.
+**Problem to solve:** 
+We don't know yet if students or their parents would value this enough to use it and/or pay for it.
 
-**What does success look like?** Most testers finish key tasks on their own, and we can secure one pilot school to invite their students to use it with at least a 30% use rate based on the number of logins. A use rate will be determined by 5 user logins in one month's time.
+**What does success look like?** 
+Most testers finish key tasks on their own, and we can secure one pilot school to invite their students to use it with at least a 30% use rate based on the number of logins. A use rate will be determined by 5 user logins in one month's time.
 
 ## At a glance
 
