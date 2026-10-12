@@ -4,11 +4,13 @@
 
 **Plan**
 
-*Where are we going?
+_Where are we going?_
 *   [Roadmap](Roadmap)
-*How do we get there?
+
+_How do we get there?_
 *   [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3)
-*Future Ideas
+
+_Future Ideas_
 *   [Backlog](Backlog)
 
 **Research**
