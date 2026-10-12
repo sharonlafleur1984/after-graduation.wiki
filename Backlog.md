@@ -3,9 +3,9 @@
 **Last updated:** October 7, 2026
 
 <details>
-<summary><b>Ideas</b>: problems worth solving, not yet decided (19)</summary>
+<summary><b>Ideas</b>: Problems worth solving, not yet decided (19)</summary>
 
-Every idea starts with the problem. For competitor features we asked: what problem does it solve, and is there a better or more current way to solve it? If not, copy it. If yes, use the better way.
+Every idea starts with the problem. For competitor features, we asked: what problem does it solve, and is there a better or more current way to solve it? If not, copy it. If yes, use the better way.
 
 | # | Problem | Recommendation | Status |
 |---|---|---|---|
