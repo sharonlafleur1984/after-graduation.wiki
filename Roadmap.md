@@ -5,7 +5,7 @@
 | Now | Next | Later |
 |---|---|---|
 | **Is it easy and fun to use?** Usability sessions | **Do families stay engaged?** A small beta with accounts | **Grow:** a pilot school |
-| **What are we missing?** A solid design system and robust code | **Is their data safe?** Set up secure login/passwords | **Partner:** School districts, State Edu. board, nonprofits |
+| **What are we missing?** A solid design system and robust code | **Is their data safe?** Set up secure login/passwords | **Partner:** school districts, state edu. board, nonprofits |
 | **Building the product:** Build out individual accounts | **Does it fit every student?** [Onboarding](https://github.com/sharonlafleur1984/after-graduation/issues/22) with multiple demographics |
 
 ## Milestones
