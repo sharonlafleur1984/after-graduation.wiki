@@ -2,10 +2,6 @@
 
 **Last updated:** October 7, 2026
 
-Every idea, fix and request, in one place.
-
-**How an idea moves:** Idea (problem written down) → Researched (options, evidence, a recommendation) → your decision → Approved, and it becomes a task. Nothing comes to you for a decision until it's researched.
-
 <details>
 <summary><b>Ideas</b>: problems worth solving, not yet decided (19)</summary>
 
@@ -271,3 +267,5 @@ Once an idea is approved, its work lives in [GitHub Issues](https://github.com/s
 </details>
 
 **Tasks** live in [GitHub Issues](https://github.com/sharonlafleur1984/after-graduation/issues). Each one says the problem it solves and when it's done.
+
+**How an idea moves:** Idea (problem written down) → Researched (options, evidence, a recommendation) → your decision → Approved, and it becomes a task. Nothing comes to you for a decision until it's researched.
