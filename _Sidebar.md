@@ -1,17 +1,12 @@
 **After Graduation**
-**Plan**
 
 [Dashboard](Home)
-[Project](https://github.com/users/sharonlafleur1984/projects/3)
 
-_Where are we going?_
-* [Roadmap](Roadmap)
+**Plan**
 
-_Where are we now?_
-* [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3)
-
-_Future Ideas_
-* [Backlog](Backlog) 
+*   [Roadmap](Roadmap)
+*   [Tasks](https://github.com/users/sharonlafleur1984/projects/3)
+*   [Backlog](Backlog)
 
 **Research**
 
@@ -24,4 +19,4 @@ _Future Ideas_
 *   [Sources](Sources)
 *   [Decisions](Decisions)
 *   [Skills and Tools](Skills-and-Tools)
-*   [Index](Documents)
+*   [Documents](Documents)

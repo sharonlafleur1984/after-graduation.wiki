@@ -2,10 +2,14 @@
 
 **Last updated:** October 7, 2026
 
-<details>
-<summary><b>Ideas</b>: Problems worth solving, not yet decided (19)</summary>
+Every idea, fix and request, in one place.
 
-Every idea starts with the problem. For a competitor feature, we asked: what problem does it solve? And is there a better or more current way to solve it? If not, copy it. If yes, use a better way.
+**How an idea moves:** Idea (problem written down) → Researched (options, evidence, a recommendation) → your decision → Approved, and it becomes a task. Nothing comes to you for a decision until it's researched.
+
+<details>
+<summary><b>Ideas</b>: problems worth solving, not yet decided (19)</summary>
+
+Every idea starts with the problem. For competitor features we asked: what problem does it solve, and is there a better or more current way to solve it? If not, copy it. If yes, use the better way.
 
 | # | Problem | Recommendation | Status |
 |---|---|---|---|
@@ -267,5 +271,3 @@ Once an idea is approved, its work lives in [GitHub Issues](https://github.com/s
 </details>
 
 **Tasks** live in [GitHub Issues](https://github.com/sharonlafleur1984/after-graduation/issues). Each one says the problem it solves and when it's done.
-
-**How an idea moves:** Idea (problem written down) → Researched (options, evidence, a recommendation) → your decision → Approved, and it becomes a task. Nothing comes to you for a decision until it's researched.
