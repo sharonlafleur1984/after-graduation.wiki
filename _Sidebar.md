@@ -3,10 +3,12 @@
 [Dashboard](Home)
 
 **Plan**
-
-*   [Roadmap](Roadmap): Where we are going now
-*   [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3): How we get there
-*   [Backlog](Backlog): Future Ideas
+*Where are we going?*
+*   [Roadmap](Roadmap)
+*How do we get there?*
+*   [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3)
+* Future Ideas*
+*   [Backlog](Backlog)
 
 **Research**
 
