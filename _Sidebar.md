@@ -1,15 +1,16 @@
 **After Graduation**
+**Plan**
 
 [Dashboard](Home)
 
-**Plan**
-
 _Where are we going?_
-[Roadmap](Roadmap) 
+* [Roadmap](Roadmap)
+
 _How do we get there?_
-[Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3) 
+* [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3)
+
 _Future Ideas_
-[Backlog](Backlog) 
+* [Backlog](Backlog) 
 
 **Research**
 
