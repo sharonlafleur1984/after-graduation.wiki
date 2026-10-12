@@ -4,9 +4,9 @@
 
 **Plan**
 
-*   [Roadmap](Roadmap)
-*   [Tasks](https://github.com/users/sharonlafleur1984/projects/3)
-*   [Backlog](Backlog)
+*   [Roadmap](Roadmap): Where we are going now
+*   [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3): How we get there
+*   [Backlog](Backlog): Future Ideas
 
 **Research**
 
