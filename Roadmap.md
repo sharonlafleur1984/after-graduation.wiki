@@ -8,6 +8,7 @@
 | **What are we missing?** A solid design system and robust code | **Is their data safe?** Set up secure login/passwords | **Partner:** school districts, state edu. board, nonprofits |
 | **Building the product:** Build out individual accounts | **Does it fit every student?** [Onboarding](https://github.com/sharonlafleur1984/after-graduation/issues/22) with multiple demographics |
 
+
 ## Milestones
 
 Each milestone is the finish line for something in Now or Next, or a point where we make a big decision.
@@ -29,10 +30,6 @@ The decision gate is the point where the test results decide whether we build.
 
 *   ✅ Foundation ready: React, TypeScript, Storybook and tests set up on the design system ([#35](https://github.com/sharonlafleur1984/after-graduation/pull/35), Oct 2026)
 
-</details>
 
-## What could go wrong
-
-These are the few things that could sink the project. We've planned for all of them, so none will catch us by surprise.
 
 **Where things live:** [Backlog](Backlog) for ideas. [Project](https://github.com/users/sharonlafleur1984/projects/3) for tasks and current status. [Decisions](Decisions) for choices made. [Research Plan](Research-Plan) for how we learn.
