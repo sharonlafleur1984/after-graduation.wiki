@@ -2,16 +2,15 @@
 **Plan**
 
 [Dashboard](Home)
-
 [Project](https://github.com/users/sharonlafleur1984/projects/3)
 
-__Where are we going?__
+_Where are we going?_
 * [Roadmap](Roadmap)
 
-__How do we get there?__
+_How do we get there?_
 * [Issues/Tasks](https://github.com/users/sharonlafleur1984/projects/3)
 
-__Future Ideas__
+_Future Ideas_
 * [Backlog](Backlog) 
 
 **Research**
