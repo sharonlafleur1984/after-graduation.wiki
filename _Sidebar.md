@@ -3,7 +3,6 @@
 [Dashboard](Home)
 
 **Plan**
-
 _Where are we going?_
 * [Roadmap](Roadmap)
 _How do we get there?_
